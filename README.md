@@ -2,7 +2,7 @@
 
 **Experimental pure-Kotlin library for XMSS public key generation only.**
 
-This library is intended solely for producing the public key and private seed material - until Ed255 and ML-DSA are compromised in which case we will implement the full signature.  
+This library is intended solely for producing the public key and private seed material - until Ed255 and ML-DSA are compromised in which case we will implement the full signature suite.  
 It does not implement signing, verification, or state management.
 
 **Status: Experimental / educational.**  
