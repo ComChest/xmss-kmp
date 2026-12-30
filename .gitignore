@@ -1,0 +1,13 @@
+.gradle/
+build/
+.idea/
+*.iml
+.kotlin/
+local.properties
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+out/
+.DS_Store
