@@ -2,8 +2,8 @@
 
 **Experimental pure-Kotlin library for XMSS public key generation only.**
 
-This library is intended solely for **key generation** (producing the public key and private seed material).  
-It does **not** implement signing, verification, or state management.
+This library is intended solely for producing the public key and private seed material - until Ed255 and ML-DSA are compromised in which case we will implement the full signature.  
+It does not implement signing, verification, or state management.
 
 **Status: Experimental / educational.**  
 Not audited, not production-ready, and not suitable for real cryptographic use. Use at your own risk.
@@ -12,6 +12,7 @@ Not audited, not production-ready, and not suitable for real cryptographic use. 
 
 - JVM
 - Kotlin/Native (Linux, macOS, iOS)
+- WASM (hopefully 2028)
 
 ## Features
 
